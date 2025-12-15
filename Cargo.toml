@@ -1,0 +1,10 @@
+[workspace]
+members = [
+  "programs/be-clear",
+]
+
+[profile.release]
+lto = "fat"
+codegen-units = 1
+opt-level = "s"
+overflow-checks = true

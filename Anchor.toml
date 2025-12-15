@@ -1,0 +1,17 @@
+[workspace]
+members = [
+  "programs/be-clear",
+]
+
+[provider]
+cluster = "devnet"
+wallet = "~/.config/solana/id.json"
+
+[programs.devnet]
+be_clear = "pyjbjauZr7faCpeKwBo58rjDLLE15AtxJ7MHQ4xFEVc"
+
+[scripts]
+test = "anchor test"
+
+[toolchain]
+anchor_version = "0.30.1"
